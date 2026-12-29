@@ -63,6 +63,9 @@ The app opens in your browser, usually at `http://localhost:8501`.
 
 ## Author
 
-**Nilesh Ramvir**, BCA (Hons.), Semester VII, Monark University
+**Nilesh Ramvir**, BCA (Hons.)
 
 Developed as an On-the-Job Training project.
+
+
+🔗 **Live Demo:** [https://airlens-aqi-dashboard.streamlit.app/](https://airlens-aqi-dashboard.streamlit.app/)
